@@ -502,7 +502,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../../../../Desktop/STRADEX/",
+      "plot": "JLCPCB/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "../../../../../Desktop/Stradex1.step",
